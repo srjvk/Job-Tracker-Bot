@@ -5,5 +5,25 @@ DISCORD_TOKEN=your_token_goes_here
 Get your token from discord.com/developers/applications
 3. Run the bot
 python bot.py
-Commands
-CommandWhat it doesExample/addAdd a new application/add company:Google role:SWE/updateUpdate the stage/update company:Google stage:OA/listList all your applications/list/statsSee a count of each stage/stats/remindGet a DM reminder in X days/remind company:Google days:3/todoSee applications not updated in 7+ days/todo/exportDownload your applications as a CSV/export
+
+Commands Example:
+/add - Add a new application
+/add company:Google role:SWE
+
+/update - Update the stage
+/update company:Google stage:OA
+
+/list - List all your applications
+/list
+
+/stats - See a count of each stage
+/stats
+
+/remind - Get a DM reminder in n days
+/remind company:Google days:3
+
+/todo - See applications not updated in 7+ days
+/todo
+
+/export - Download your applications as a CSV
+/export
