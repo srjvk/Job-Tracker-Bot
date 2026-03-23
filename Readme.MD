@@ -7,6 +7,7 @@ Get your token from discord.com/developers/applications
 python bot.py
 
 Commands Example:
+
 /add - Add a new application
 /add company:Google role:SWE
 
